@@ -1,16 +1,22 @@
-## Hi there 👋
+# Mohamed Ramadan
 
-<!--
-**Mohamedramadan33/Mohamedramadan33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Data Analyst | Power BI, SQL, Python, Excel | BI Instructor & Analytics Engineer
 
-Here are some ideas to get you started:
+أبني Dashboards وتقارير تساعد فرق الشغل تاخد قرارات أوضح، وأدرّس تحليل البيانات بالتطبيق العملي.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build BI dashboards, data models, and analytics workflows that turn raw data into decisions, and I teach data analysis through hands-on projects.
+
+## Tools
+Power BI · DAX · SQL · Python · Excel · Microsoft Fabric
+
+## Selected projects
+- [SQL Data Warehouse](https://github.com/Mohamedramadan33/sql-data-warehouse-project) — Medallion architecture and star schema in SQL Server
+- [Student Data Cleaning](https://github.com/Mohamedramadan33/Data-preprocessing) — data cleaning and standardization with Python and pandas
+- [Library Management System](https://github.com/Mohamedramadan33/SQL-Task) — SQL Server schema, stored procedures, views, and triggers
+
+## Teaching & consulting
+Data analysis training (Excel, Advanced Excel, Power BI) and BI consulting: dashboard design, semantic models, and KPI definitions.
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/mo-ramadan99/
+- YouTube: Data With Mohamed Ramadan
